@@ -1,6 +1,6 @@
 **automatedscreenrecorder Wiki**
 
-* [Home](https://github.com/setloginname/projectHeadwire/wiki)  
+* [Home](https://github.com/Kaeties/automatedscreenrecorder/wiki)  
   
 **Getting started with automatedscreenrecorder**
 * [System prerequisites](https://github.com/Kaeties/automatedscreenrecorder/wiki/System-prerequisites)
