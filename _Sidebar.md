@@ -4,5 +4,5 @@
   
 **Getting started with automatedscreenrecorder**
 * [System prerequisites](https://github.com/setloginname/projectHeadwire/wiki/System-prerequisites)
-* [First steps](https://github.com/setloginname/projectHeadwire/wiki/First-steps)
+* [First steps](https://github.com/Kaeties/automatedscreenrecorder/wiki/First-steps)
 * [Commands](https://github.com/Kaeties/automatedscreenrecorder/wiki/Commands)
