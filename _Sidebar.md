@@ -1,0 +1,8 @@
+**automatedscreenrecorder Wiki**
+
+* [Home](https://github.com/setloginname/projectHeadwire/wiki)  
+  
+**Getting started with automatedscreenrecorder**
+* [System prerequisites](https://github.com/setloginname/projectHeadwire/wiki/System-prerequisites)
+* [First steps](https://github.com/setloginname/projectHeadwire/wiki/First-steps)
+* [Commands](https://github.com/setloginname/projectHeadwire/wiki/Commands)
