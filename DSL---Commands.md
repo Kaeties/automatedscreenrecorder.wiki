@@ -25,10 +25,10 @@ Commands
 
 Example:
 
-| Command | Parameter |
-| --- | --- |
-| use | chrome |
-| open | www.google.com |
-| goToAndClick | id=lst-ib |
-| input | headwire |
-| enter | --- |
+| Command (codeword) | Parameter 1 (variable) |Parameter 2 (type)|
+| --- | --- | --- |
+| use | chrome | --- |
+| open | www.google.com | --- |
+| goToAndClick | id=lst-ib | --- |
+| input | headwire | --- |
+| enter | --- | --- |
