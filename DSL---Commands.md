@@ -23,3 +23,12 @@ Commands
 | quit | Stop application |
 
 
+Example:
+
+| Command | Parameter |
+| --- | --- |
+| use | chrome |
+| open | www.google.com |
+| goToAndClick | id=lst-ib |
+| input | headwire |
+| enter | --- |
