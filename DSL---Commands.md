@@ -1,4 +1,4 @@
-xpath, id, name
+In order to navigate through the page, it is possible to search, identify and select elements through xpath, id and name.
 
 Commands
 
