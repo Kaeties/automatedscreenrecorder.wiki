@@ -4,20 +4,22 @@ Commands
 
 | Command | Description |
 | --- | --- |
-| start | List all new or modified files |
-| stop | List all new or modified files |
-| use | List all new or modified files |
-| open | List all new or modified files |
-| click | List all new or modified files |
-| goTo | List all new or modified files |
-| input | List all new or modified files |
-| rightclick | List all new or modified files |
-| doubleclick | List all new or modified files |
-| getItem | List all new or modified files |
-| highlight | List all new or modified files |
-| scrolldown | List all new or modified files |
-| scrollup | Show file differences that haven't been staged |
-| enter | List all new or modified files |
-| quit | List all new or modified files |
-| goToAndClick | Show file differences that haven't been staged |
-| dragAndDrop | List all new or modified files |
+| start | Start recorder |
+| stop | Stop recorder |
+| use | Define which browser to use (Google Chrome or Mozilla Firefox |
+| open | Open URL |
+| click | Click on element |
+| goTo | Move mousepointer to element |
+| goToAndClick | Move mousepointer to element and click |
+| dragAndDrop | Drag and drop function |
+| input | Textfield input |
+| rightclick | Rightclick element |
+| doubleclick | Doubleclick element |
+| getItem | -------- |
+| highlight | Highlight element on click |
+| scrolldown | Scroll down on page |
+| scrollup | Scroll up on page |
+| enter | Simulates enter key |
+| quit | Stop application |
+
+
