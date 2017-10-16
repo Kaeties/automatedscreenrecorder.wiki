@@ -1,4 +1,4 @@
-In order to navigate through the page, it is possible to search, identify and select elements through xpath, id and name.
+In order to navigate through the page, it is possible to search, identify and select elements through **xpath**, **id** and **name**.
 
 Commands
 
@@ -29,6 +29,6 @@ Example:
 | --- | --- | --- |
 | use | chrome | --- |
 | open | www.google.com | --- |
-| goToAndClick | id=lst-ib | --- |
+| goToAndClick | lst-ib | id |
 | input | headwire | --- |
 | enter | --- | --- |
