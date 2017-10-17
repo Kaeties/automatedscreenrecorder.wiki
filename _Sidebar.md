@@ -5,4 +5,4 @@
 **Getting started with automatedscreenrecorder**
 * [System prerequisites](https://github.com/Kaeties/automatedscreenrecorder/wiki/System-prerequisites)
 * [First steps](https://github.com/Kaeties/automatedscreenrecorder/wiki/First-steps)
-* [Commands](https://github.com/Kaeties/automatedscreenrecorder/wiki/Commands)
+* [Commands](https://github.com/Kaeties/automatedscreenrecorder/wiki/DSL---Commands)
