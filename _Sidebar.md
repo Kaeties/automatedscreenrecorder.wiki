@@ -4,4 +4,4 @@
   
 **Getting started with automatedscreenrecorder**
 * [First steps](https://github.com/Kaeties/automatedscreenrecorder/wiki/First-steps)
-* [DSL Commands](https://github.com/Kaeties/automatedscreenrecorder/wiki/DSL---Commands)
+* [Run the application](https://github.com/Kaeties/automatedscreenrecorder/wiki/DSL---Commands)
