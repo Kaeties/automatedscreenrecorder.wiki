@@ -4,3 +4,6 @@ Download and install the Java Software Development Kit (JDK) [here](Java SDK: ht
 
 
 Step 2 - Download browser driver
+Download the driver for one of the supported browsers: Google Chrome or Mozilla Firefox here: http://www.seleniumhq.org/download/
+
+[Google](www.google.ch)
