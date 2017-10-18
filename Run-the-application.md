@@ -46,4 +46,6 @@ Example:
 
 In order to use Amazon's web service [Polly](https://aws.amazon.com/polly/), go through [this procedure](https://aws.amazon.com/polly/getting-started/) first.
 
+Download and install SDK [here](https://aws.amazon.com/polly/developers/#sdk).
+
 
