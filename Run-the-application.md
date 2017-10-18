@@ -22,7 +22,7 @@ In order to navigate through the page, it is possible to search, identify and se
 | scrolldown | Scroll down on page |
 | scrollup | Scroll up on page |
 | enter | Simulates enter key |
-| textToSpeech | Generate a mp3 file using AWS Polly |
+| textToSpeech | Generate an mp3 file using AWS Polly |
 | audio | --- |
 | video | --- |
 | upload | Upload video to YouTube |
