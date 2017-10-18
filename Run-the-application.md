@@ -44,6 +44,6 @@ Example:
 
 ## AWS Polly
 
-In order to use Amazon's web service Polly, visit [Amazon Polly](https://aws.amazon.com/polly/).
+In order to use Amazon's web service [Polly](https://aws.amazon.com/polly/), go through [this procedure](https://aws.amazon.com/polly/getting-started/) first.
 
 
