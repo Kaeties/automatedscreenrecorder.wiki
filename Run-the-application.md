@@ -22,6 +22,9 @@ In order to navigate through the page, it is possible to search, identify and se
 | scrolldown | Scroll down on page |
 | scrollup | Scroll up on page |
 | enter | Simulates enter key |
+| textToSpeech | --- |
+| audio | --- |
+| video | --- |
 | quit | Stop application |
 
 
