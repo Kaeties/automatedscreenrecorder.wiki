@@ -19,7 +19,7 @@
 1. **Download browser driver**
    Download the driver for one of the supported browsers:
 
-   Google Chrome or Mozilla Firefox here: [Selenium components](http://www.seleniumhq.org/download/)
+   [Selenium components (for Google Chrome and Mozilla Firefox](http://www.seleniumhq.org/download/)
 
 
 1. **Install FFmpeg to merge audio & video:** 
