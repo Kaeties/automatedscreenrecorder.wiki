@@ -1,11 +1,11 @@
 ## Overview on how to Run and create the screencast:
 
 1. Download and install JDK
-2. Download browser driver
-3. Download and install FFmpeg (optional for video & audio merge)
-4. Set up an AWS Account (optional for text to speech service)
-5. Create and edit DSL textfile
-6. Run .jar file with arguments in command prompt
+1. Download browser driver
+1. Download and install FFmpeg (optional for video & audio merge)
+1. Set up an AWS Account (optional for text to speech service)
+1. Create and edit DSL textfile
+1. Run .jar file with arguments in command prompt
 
 
 ---
