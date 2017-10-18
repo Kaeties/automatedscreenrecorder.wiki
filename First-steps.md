@@ -11,5 +11,6 @@ Google Chrome or Mozilla Firefox here: [Selenium](http://www.seleniumhq.org/down
 
 
 
+
 **Step 3** - Install FFmpeg to merge audio & video: 
 [FFmpeg](https://www.ffmpeg.org/)
