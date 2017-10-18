@@ -18,16 +18,16 @@ In order to navigate through the page, it is possible to search, identify and se
 | input | Textfield input |
 | rightclick | Rightclick element |
 | doubleclick | Doubleclick element |
-| getItem | -------- |
+| getItem | Select item after rightclicking element |
 | highlight | Highlight element on click |
 | scrolldown | Scroll down on page |
 | scrollup | Scroll up on page |
 | enter | Simulates enter key |
 | textToSpeech | Generate an mp3 file using AWS Polly |
-| audio | --- |
-| video | --- |
+| audio | Defines path where the audio file is located |
+| video | Name of videofile and location of ffmpeg bin folder in order to merge audio and video |
 | upload | Upload video to YouTube |
-| quit | Stop application |
+| quit | Close browser |
 
 
 Example:
