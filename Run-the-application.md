@@ -1,6 +1,6 @@
-The application is controlled by a DSL text file. The commands 
 
-
+---
+##DSL file
 In order to navigate through the page, it is possible to search, identify and select elements through **xpath**, **id** and **name**.
 
 
