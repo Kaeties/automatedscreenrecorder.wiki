@@ -56,7 +56,8 @@ In order to navigate through the page, it is possible to search, identify and se
 | highlight | Highlight element on click |
 | scrolldown | Scroll down on page |
 | scrollup | Scroll up on page |
-| enter | Simulates enter key |
+| enter | Simulates return key to submit |
+| returnKey | Simulates return key for line break |
 | textToSpeech | Generate an mp3 file using AWS Polly |
 | audio | Defines path where the audio file is located |
 | video | Name of videofile and location of ffmpeg bin folder in order to merge audio and video |
