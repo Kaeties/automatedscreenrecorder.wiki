@@ -1,3 +1,12 @@
+## Overview on how to Run and create the screencast:
+
+1. Download and install JDK
+2. Download browser driver
+3. Download and install FFmpeg (optional for video & audio merge)
+4. Set up an AWS Account
+5. Create and edit DSL textfile
+6. Run .jar file with arguments in command prompt
+
 
 ---
 ## DSL file
@@ -45,7 +54,7 @@ Example:
 ---
 ## AWS Polly
 
-In order to use and get to know Amazon's web service [Polly](https://aws.amazon.com/polly/), visit the [AWS Documentation](http://docs.aws.amazon.com/polly/latest/dg/what-is.html). Setting up an [AWS Account](http://docs.aws.amazon.com/polly/latest/dg/setting-up.html) and creating a user is mandatory in order for you to use the service. After successfully signing up, look for your AWS AccessKeyID and your AWSSecretKey. You'll need the credentials to [connect the SDK to Amazons Services](http://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/setup-credentials.html).
+In order to get to know and use Amazon's web service [Polly](https://aws.amazon.com/polly/), visit the [AWS Documentation](http://docs.aws.amazon.com/polly/latest/dg/what-is.html). Setting up an [AWS Account](http://docs.aws.amazon.com/polly/latest/dg/setting-up.html) and creating a user is mandatory for you to use the service. After successfully signing up, look for your AWS AccessKeyID and your AWSSecretKey. You'll need the credentials to [connect the SDK to Amazons Services](http://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/setup-credentials.html).
 
 
 
