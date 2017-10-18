@@ -45,7 +45,9 @@ Example:
 ---
 ## AWS Polly
 
-In order to use and get to know Amazon's web service [Polly](https://aws.amazon.com/polly/), visit the [AWS Ddocumentation](http://docs.aws.amazon.com/polly/latest/dg/what-is.html). Setting up an [AWS Account](http://docs.aws.amazon.com/polly/latest/dg/setting-up.html) and creating a user is mandatory in order for you to use the service. The 
+In order to use and get to know Amazon's web service [Polly](https://aws.amazon.com/polly/), visit the [AWS Documentation](http://docs.aws.amazon.com/polly/latest/dg/what-is.html). Setting up an [AWS Account](http://docs.aws.amazon.com/polly/latest/dg/setting-up.html) and creating a user is mandatory in order for you to use the service. After successfully signing up, look for your AWS AccessKeyID and your AWSSecretKey. You'll need the credentials to [connect the SDK to Amazons Services](http://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/setup-credentials.html).
+
+
 
 
 
