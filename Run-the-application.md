@@ -76,6 +76,9 @@ Example:
 
 
 ---
+## Run program
+
+The best way to start the program is using the command prompt, as you'll need to provide the path to your browser driver and your DSL file.
 
 
 
