@@ -6,7 +6,7 @@ Download and install the Java Software Development Kit (JDK):
 **Step 2** - Download browser driver
 Download the driver for one of the supported browsers:
 
-Google Chrome or Mozilla Firefox here: [Selenium](http://www.seleniumhq.org/download/)
+Google Chrome or Mozilla Firefox here: [Selenium components](http://www.seleniumhq.org/download/)
 
 
 **Step 3** - Install FFmpeg to merge audio & video: 
