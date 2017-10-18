@@ -40,3 +40,10 @@ Example:
 | enter | --- | --- |
 
 
+
+
+## AWS Polly
+
+In order to use Amazon's web service Polly, visit [Amazon Polly](https://aws.amazon.com/polly/).
+
+
