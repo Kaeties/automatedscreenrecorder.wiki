@@ -25,6 +25,7 @@ In order to navigate through the page, it is possible to search, identify and se
 | textToSpeech | --- |
 | audio | --- |
 | video | --- |
+| upload | --- |
 | quit | Stop application |
 
 
