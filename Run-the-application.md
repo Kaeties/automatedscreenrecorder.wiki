@@ -41,10 +41,10 @@ Example:
 
 
 
-
+---
 ## AWS Polly
 
-In order to use Amazon's web service [Polly](https://aws.amazon.com/polly/), go through [this documentation](http://docs.aws.amazon.com/polly/latest/dg/what-is.html).
+In order to use and get to know Amazon's web service [Polly](https://aws.amazon.com/polly/), visit the [AWS Ddocumentation](http://docs.aws.amazon.com/polly/latest/dg/what-is.html). Setting up an [AWS Account](http://docs.aws.amazon.com/polly/latest/dg/setting-up.html) and creating a user is mandatory in order for you to use the service. The 
 
 
 
